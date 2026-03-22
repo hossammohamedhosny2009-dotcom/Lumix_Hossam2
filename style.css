@@ -76,7 +76,7 @@ color: #200016;
     color: white;
     font-size: 25px;
     text-transform: uppercase;
-    transform: translatey(-140px);
+    transform: translatey(-200px);
 }
 .content{
     color: white;
@@ -89,3 +89,5 @@ color: #200016;
 .content p{
     margin: 20px;
 }
+
+
